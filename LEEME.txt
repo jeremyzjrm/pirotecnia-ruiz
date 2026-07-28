@@ -1,0 +1,7 @@
+CORRECCIÓN DE ORDEN DE IMÁGENES — Pirotecnia Ruiz
+
+1. Sube TODOS los archivos de esta carpeta al repositorio.
+2. Reemplaza index.html con el index.html incluido.
+3. Los archivos de imagen tienen nombres nuevos (ruiz_...) para evitar confundirlos con los anteriores.
+4. No borres styles.css ni script.js.
+5. GitHub Pages se actualizará automáticamente tras el commit.
