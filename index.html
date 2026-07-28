@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Pirotecnia Ruiz — sitio informativo y catálogo visual. Iluminamos tus mejores momentos.">
+  <title>Pirotecnia Ruiz | Iluminamos tus mejores momentos</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/images/logo.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+    <div class="age-card">
+      <div class="age-badge">18+</div>
+      <p class="eyebrow">ACCESO RESPONSABLE</p>
+      <h1 id="ageTitle">Este sitio está dirigido únicamente a personas adultas.</h1>
+      <p>El contenido es informativo. La pirotecnia requiere manejo responsable y cumplimiento de las normas aplicables en cada localidad.</p>
+      <div class="age-actions">
+        <button class="btn primary" id="confirmAdult">Soy mayor de 18 años</button>
+        <button class="btn ghost" id="leaveSite">Salir</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="top">
+    <a class="brand" href="#inicio" aria-label="Pirotecnia Ruiz - Inicio">
+      <img src="assets/images/logo.webp" alt="Pirotecnia Ruiz">
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#seguridad">Seguridad</a>
+      <a href="#faq">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="spark s1"></div><div class="spark s2"></div><div class="spark s3"></div>
+      <div class="hero-copy reveal">
+        <div class="pill">Hecho en México • Calidad • Tradición</div>
+        <p class="eyebrow">BIENVENIDOS A</p>
+        <h1>PIROTECNIA <span>RUIZ</span></h1>
+        <p class="slogan">Iluminamos tus mejores momentos.</p>
+        <p class="hero-text">Empresa mexicana dedicada a presentar un amplio surtido de pirotecnia para clientes adultos, con atención cercana, precios accesibles y entregas organizadas.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#catalogo">Explorar catálogo</a>
+          <a class="btn secondary" href="#nosotros">Conócenos</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9 AM–9 PM</strong><span>Horario de atención</span></div>
+          <div><strong>CDMX + EDOMEX</strong><span>Zona principal</span></div>
+          <div><strong>18+</strong><span>Solo personas adultas</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="image-frame">
+          <img src="assets/images/mascota.webp" alt="Mascota de Pirotecnia Ruiz">
+        </div>
+        <div class="floating-card">
+          <span>✨</span>
+          <div><strong>Identidad Ruiz</strong><small>Color, tradición y atención personalizada.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>✦ Productos de calidad</span>
+      <span>✦ Amplio surtido</span>
+      <span>✦ Atención personalizada</span>
+      <span>✦ Entregas programadas</span>
+    </section>
+
+    <section class="section" id="nosotros">
+      <div class="section-head reveal">
+        <p class="eyebrow">NUESTRA HISTORIA</p>
+        <h2>Una empresa joven, con una misión clara.</h2>
+        <p>Pirotecnia Ruiz comenzó aproximadamente hace un mes con el objetivo de ofrecer una experiencia cercana, productos de buena calidad y opciones accesibles.</p>
+      </div>
+      <div class="about-grid">
+        <article class="glass reveal">
+          <div class="icon">🎆</div>
+          <h3>Nuestra misión</h3>
+          <p>Hacer que las celebraciones sean especiales, coloridas y memorables, acompañándolas con productos seleccionados y una atención responsable.</p>
+        </article>
+        <article class="glass reveal">
+          <div class="icon">🤝</div>
+          <h3>Lo que nos diferencia</h3>
+          <p>Atención directa, entregas organizadas, precios accesibles y búsqueda constante de buena calidad en nuestro surtido.</p>
+        </article>
+        <article class="glass reveal">
+          <div class="icon">🇲🇽</div>
+          <h3>Hecho en México</h3>
+          <p>Una identidad visual inspirada en tradición, color y orgullo por el trabajo artesanal mexicano.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="catalogo">
+      <div class="section-head reveal">
+        <p class="eyebrow">CATÁLOGO VISUAL</p>
+        <h2>Explora nuestro surtido.</h2>
+        <p>Catálogo informativo sin precios publicados. La disponibilidad puede cambiar. Usa el buscador y los filtros para encontrar productos por nombre o categoría.</p>
+      </div>
+
+      <div class="catalog-tools reveal">
+        <label class="search">
+          <span>⌕</span>
+          <input id="catalogSearch" type="search" placeholder="Buscar, por ejemplo: cazuelitas, rollitos..." autocomplete="off">
+        </label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="luz">Luz y color</button>
+          <button class="filter" data-filter="surtido">Surtidos</button>
+          <button class="filter" data-filter="tradicional">Tradicionales</button>
+          <button class="filter" data-filter="lista">Más disponibles</button>
+        </div>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid">
+        <article class="product reveal" data-name="cazuelitas colores luz tradicional" data-category="luz tradicional">
+          <button class="product-image" data-lightbox="assets/images/cazuelitas.webp" aria-label="Ampliar Cazuelitas">
+            <img src="assets/images/cazuelitas.webp" alt="Cazuelitas Pirotecnia Ruiz" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Luz y color</span><h3>Cazuelitas</h3><p>Presentación colorida de tradición artesanal, mostrada en diferentes tonos.</p></div>
+        </article>
+
+        <article class="product reveal" data-name="surtido color multicolor tradicional" data-category="surtido tradicional">
+          <button class="product-image" data-lightbox="assets/images/surtido_color.webp" aria-label="Ampliar surtido de color">
+            <img src="assets/images/surtido_color.webp" alt="Surtido de color Pirotecnia Ruiz" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Surtido</span><h3>Surtido de color</h3><p>Presentación variada y visualmente llamativa para el catálogo de la marca.</p></div>
+        </article>
+
+        <article class="product reveal" data-name="chifladores de pisi chifladores tradicionales" data-category="tradicional">
+          <button class="product-image" data-lightbox="assets/images/chifladores.webp" aria-label="Ampliar Chifladores de Pisi">
+            <img src="assets/images/chifladores.webp" alt="Chifladores de Pisi" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Tradicional</span><h3>Chifladores de Pisi</h3><p>Producto tradicional presentado en paquete multicolor.</p></div>
+        </article>
+
+        <article class="product reveal" data-name="rollitos tradicionales rollos" data-category="tradicional">
+          <button class="product-image" data-lightbox="assets/images/rollitos.webp" aria-label="Ampliar Rollitos">
+            <img src="assets/images/rollitos.webp" alt="Rollitos Pirotecnia Ruiz" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Tradicional</span><h3>Rollitos</h3><p>Presentación clásica del surtido de Pirotecnia Ruiz.</p></div>
+        </article>
+
+        <article class="product reveal" data-name="varitas de luz luces tradicional" data-category="luz tradicional">
+          <button class="product-image" data-lightbox="assets/images/varitas.webp" aria-label="Ampliar Varitas de Luz">
+            <img src="assets/images/varitas.webp" alt="Varitas de Luz" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Luz y color</span><h3>Varitas de Luz</h3><p>Presentación visual para celebraciones, destacada por su empaque temático.</p></div>
+        </article>
+
+        <article class="product reveal" data-name="surtido rosa surtido color" data-category="surtido">
+          <button class="product-image" data-lightbox="assets/images/surtido_rosa.webp" aria-label="Ampliar surtido rosa">
+            <img src="assets/images/surtido_rosa.webp" alt="Surtido rosa" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Surtido</span><h3>Surtido Rosa</h3><p>Presentación en tonos rosa con identidad visual de Pirotecnia Ruiz.</p></div>
+        </article>
+
+        <article class="product reveal" data-name="doble surtido multicolor clasico azul" data-category="surtido">
+          <button class="product-image" data-lightbox="assets/images/doble_surtido.webp" aria-label="Ampliar doble surtido">
+            <img src="assets/images/doble_surtido.webp" alt="Doble surtido multicolor y azul" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Surtido</span><h3>Doble surtido</h3><p>Dos presentaciones visuales: multicolor y clásico azul.</p></div>
+        </article>
+
+        <article class="product reveal" data-name="surtido multicolor colores" data-category="surtido">
+          <button class="product-image" data-lightbox="assets/images/surtido_multicolor.webp" aria-label="Ampliar surtido multicolor">
+            <img src="assets/images/surtido_multicolor.webp" alt="Surtido multicolor" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Surtido</span><h3>Surtido Multicolor</h3><p>Presentación multicolor con empaque reforzado y branding de la empresa.</p></div>
+        </article>
+
+        <article class="product reveal" data-name="hormiguero tradicional" data-category="tradicional">
+          <button class="product-image" data-lightbox="assets/images/hormiguero.webp" aria-label="Ampliar Hormiguero">
+            <img src="assets/images/hormiguero.webp" alt="Hormiguero Pirotecnia Ruiz" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Tradicional</span><h3>Hormiguero</h3><p>Presentación artesanal con etiqueta oficial de Pirotecnia Ruiz.</p></div>
+        </article>
+
+        <article class="product product-wide reveal" data-name="mas productos disponibles lista escupidor cometa volcan fiesta regia pajarera huevo codorniz minions cara diablo carrillera bengala abejorro garra hulk misil olla candela cometon silbato canon ris cohete bambi" data-category="lista">
+          <button class="product-image" data-lightbox="assets/images/mas_productos.webp" aria-label="Ampliar lista de más productos disponibles">
+            <img src="assets/images/mas_productos.webp" alt="Más productos disponibles" loading="lazy">
+          </button>
+          <div class="product-body"><span class="tag">Más disponibles</span><h3>Más productos</h3><p>Consulta esta lámina para conocer otros nombres incluidos en nuestro surtido.</p></div>
+        </article>
+      </div>
+      <div class="empty-state" id="emptyState">No encontramos productos que coincidan con tu búsqueda.</div>
+    </section>
+
+    <section class="feature-banner">
+      <img src="assets/images/bienvenida.webp" alt="Bienvenidos a Pirotecnia Ruiz" loading="lazy">
+      <div class="feature-copy">
+        <p class="eyebrow">IDENTIDAD DE MARCA</p>
+        <h2>Calidad, tradición y diversión.</h2>
+        <p>Una presencia visual consistente para que Pirotecnia Ruiz sea fácil de reconocer en web y redes sociales.</p>
+      </div>
+    </section>
+
+    <section class="section safety" id="seguridad">
+      <div class="section-head reveal">
+        <p class="eyebrow">SEGURIDAD Y RESPONSABILIDAD</p>
+        <h2>Información clara antes de cualquier operación.</h2>
+      </div>
+      <div class="safety-layout">
+        <article class="notice reveal">
+          <div class="notice-icon">⚠</div>
+          <div>
+            <h3>Aviso importante</h3>
+            <p>La pirotecnia debe ser manejada exclusivamente por personas adultas y conforme a las disposiciones aplicables en su localidad. Manténgase fuera del alcance de menores y siga siempre las indicaciones de seguridad del fabricante.</p>
+          </div>
+        </article>
+        <div class="policy-grid">
+          <article class="policy reveal"><h3>Responsabilidad</h3><p>Después de la entrega, la empresa no se responsabiliza por incidentes derivados de uso indebido, almacenamiento incorrecto o manipulación inadecuada.</p></article>
+          <article class="policy reveal"><h3>Cambios y devoluciones</h3><p>Por la naturaleza del producto, las políticas de cambios y devoluciones se comunican antes de cualquier operación y siempre se sujetan a la legislación aplicable.</p></article>
+          <article class="policy reveal"><h3>Disponibilidad</h3><p>El catálogo es informativo y la disponibilidad de artículos puede cambiar sin previo aviso.</p></article>
+          <article class="policy reveal"><h3>Uso responsable</h3><p>El comprador adulto es responsable de cumplir con las normas de su localidad y con las indicaciones de seguridad aplicables.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-head reveal">
+        <p class="eyebrow">PREGUNTAS FRECUENTES</p>
+        <h2>Información rápida.</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal"><summary>¿Realizan entregas?</summary><p>La zona principal de atención incluye CDMX y Estado de México. La cobertura y disponibilidad se confirman directamente con el equipo.</p></details>
+        <details class="reveal"><summary>¿Realizan envíos a otros estados?</summary><p>La información sobre envíos nacionales se consulta directamente, ya que depende de disponibilidad y de las condiciones aplicables.</p></details>
+        <details class="reveal"><summary>¿Qué métodos de pago manejan?</summary><p>Transferencia y efectivo. El efectivo se contempla únicamente contra entrega.</p></details>
+        <details class="reveal"><summary>¿Publican precios en el catálogo?</summary><p>No. El catálogo de este sitio es informativo y los precios no se muestran públicamente.</p></details>
+        <details class="reveal"><summary>¿Quién puede adquirir estos productos?</summary><p>La atención está dirigida exclusivamente a personas mayores de 18 años.</p></details>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="section-head reveal">
+        <p class="eyebrow">CONTACTO GENERAL</p>
+        <h2>Conoce nuestros canales oficiales.</h2>
+        <p>Para información general sobre la empresa, disponibilidad, políticas o cobertura, utiliza los datos oficiales.</p>
+      </div>
+      <div class="contact-grid">
+        <article class="contact-card reveal"><span>☎</span><div><strong>Teléfonos</strong><p>55 7915 1684<br>56 3066 7339</p></div></article>
+        <article class="contact-card reveal"><span>✉</span><div><strong>Correo</strong><p>empresar607@gmail.com</p></div></article>
+        <article class="contact-card reveal"><span>◷</span><div><strong>Horario</strong><p>9:00 a.m. – 9:00 p.m.</p></div></article>
+        <article class="contact-card reveal"><span>⌖</span><div><strong>Cobertura</strong><p>CDMX y Estado de México</p></div></article>
+      </div>
+      <div class="contact-actions reveal">
+        <a class="btn secondary" href="mailto:empresar607@gmail.com">Enviar correo</a>
+        <a class="btn secondary" href="https://www.facebook.com/share/1D2UH1Wobm/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <img src="assets/images/logo.webp" alt="Pirotecnia Ruiz">
+      <div><strong>Pirotecnia Ruiz</strong><p>Iluminamos tus mejores momentos.</p></div>
+    </div>
+    <div class="footer-links">
+      <button data-modal="terms">Términos y condiciones</button>
+      <button data-modal="privacy">Aviso de privacidad</button>
+      <a href="#seguridad">Uso responsable</a>
+    </div>
+    <p class="legal">Venta y manejo exclusivamente para personas adultas, conforme a la normativa aplicable. Pirotecnia Ruiz promueve el uso seguro y responsable de todos sus productos.</p>
+    <p class="copyright">© 2026 Pirotecnia Ruiz. Todos los derechos reservados.</p>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Volver arriba">↑</button>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">×</button>
+    <img id="lightboxImage" alt="">
+  </div>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
